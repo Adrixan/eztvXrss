@@ -35,7 +35,7 @@ $initialSource = htmlspecialchars((string) ($_GET['source'] ?? 'any'), ENT_QUOTE
         eztvXrss Feed Generator
       </h1>
       <p class="header-subtitle">
-        Create clean, custom-filtered RSS 2.0 feeds directly from the EZTV API by IMDb ID. Instant updates, zero caching.
+        Build custom-filtered RSS 2.0 feeds from the EZTV API by IMDb ID.
       </p>
     </header>
 
@@ -243,7 +243,7 @@ $initialSource = htmlspecialchars((string) ($_GET['source'] ?? 'any'), ENT_QUOTE
 
     <footer style="margin-top: 3rem; text-align: center; color: var(--text-muted); font-size: 0.85rem; border-top: 1px solid var(--border-color); padding-top: 1.5rem;">
       <p>eztvXrss Feed Generator · Data sourced directly from EZTV API (<code>https://eztvx.to/api/</code>)</p>
-      <p style="margin-top: 0.25rem;">Live unbuffered reload · RFC 2822 dates · Hourly reader refresh · WCAG 2.1 AA Compliant</p>
+      <p style="margin-top: 0.25rem;">Live unbuffered reload · RFC 2822 dates · Hourly reader refresh</p>
     </footer>
   </div>
 
