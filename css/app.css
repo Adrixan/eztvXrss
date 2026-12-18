@@ -7,6 +7,7 @@
   --primary-color: #0284c7;
   --primary-hover: #0369a1;
   --primary-focus-ring: rgba(2, 132, 199, 0.4);
+  --on-primary: #ffffff;
   --success-color: #15803d;
   --success-bg: #dcfce7;
   --badge-bg: #e2e8f0;
@@ -19,21 +20,22 @@
 
 @media (prefers-color-scheme: dark) {
   :root {
-    --bg-color: #0b0f19;
-    --card-bg: #151e2e;
-    --text-main: #f1f5f9;
-    --text-muted: #94a3b8;
-    --border-color: #334155;
-    --primary-color: #38bdf8;
-    --primary-hover: #7dd3fc;
-    --primary-focus-ring: rgba(56, 189, 248, 0.4);
+    --bg-color: #121212;
+    --card-bg: #1e1e1e;
+    --text-main: #e0e0e0;
+    --text-muted: #a3a3a3;
+    --border-color: #333333;
+    --primary-color: #4ade80;
+    --primary-hover: #a7f3d0;
+    --primary-focus-ring: rgba(74, 222, 128, 0.4);
+    --on-primary: #121212;
     --success-color: #4ade80;
-    --success-bg: #064e3b;
-    --badge-bg: #1e293b;
-    --badge-text: #e2e8f0;
-    --code-bg: #0f172a;
-    --table-border: #334155;
-    --table-stripe: #111827;
+    --success-bg: rgba(74, 222, 128, 0.12);
+    --badge-bg: #1e1e1e;
+    --badge-text: #e0e0e0;
+    --code-bg: #1e1e1e;
+    --table-border: #333333;
+    --table-stripe: #1a1a1a;
     --shadow: 0 4px 6px -1px rgb(0 0 0 / 0.4), 0 2px 4px -2px rgb(0 0 0 / 0.3);
   }
 }
@@ -65,7 +67,7 @@ header {
 
 .header-title {
   font-size: 2rem;
-  font-weight: 700;
+  font-weight: 600;
   display: flex;
   align-items: center;
   gap: 0.75rem;
@@ -78,12 +80,13 @@ header {
 }
 
 .card {
-  background: var(--card-bg);
-  border: 1px solid var(--border-color);
-  border-radius: 0.75rem;
-  padding: 1.5rem;
-  margin-bottom: 1.5rem;
-  box-shadow: var(--shadow);
+  background: none;
+  border-top: 1px solid var(--border-color);
+  padding: 1.75rem 0;
+}
+
+main > .card:first-child {
+  border-top: none;
 }
 
 .card-title {
@@ -159,7 +162,7 @@ a:focus-visible {
 
 .btn-primary {
   background-color: var(--primary-color);
-  color: #ffffff;
+  color: var(--on-primary);
 }
 
 .btn-primary:hover {
